@@ -1,0 +1,13 @@
+export default {
+  async fetch(request) {
+    return new Response(
+      JSON.stringify({ ok: true, unlocked: true, reward: "50 Coins" }),
+      {
+        headers: {
+          "Content-Type": "application/json",
+          "Access-Control-Allow-Origin": "*"
+        }
+      }
+    );
+  }
+};
